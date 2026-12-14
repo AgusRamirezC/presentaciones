@@ -407,3 +407,6 @@ h2.wide{max-width:32ch}
 .dkr:last-child{border-bottom:0}
 .dkr span{color:#bcd8f2;white-space:nowrap}
 .dkr b{color:#fff;font-weight:600;text-align:right}
+
+/* Tecla H: oculta la barra de navegación */
+body.nonav #nav{display:none}

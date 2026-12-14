@@ -32,6 +32,7 @@ function go(i) {
 document.getElementById('prev').onclick = () => go(cur - 1);
 document.getElementById('next').onclick = () => go(cur + 1);
 document.addEventListener('keydown', e => {
+  if (e.key === 'h' || e.key === 'H') { document.body.classList.toggle('nonav'); return; }
   if (['ArrowRight', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); go(cur + 1); }
   if (['ArrowLeft', 'PageUp'].includes(e.key)) { e.preventDefault(); go(cur - 1); }
   if (e.key === 'Home') go(0);
